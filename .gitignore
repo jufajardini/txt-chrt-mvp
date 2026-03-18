@@ -1,0 +1,10 @@
+venv/
+
+# Ruff stuff
+.ruff_cache/
+
+# Pytest stuff
+.pytest_cache/
+
+# Doc builds
+docs/_build/
